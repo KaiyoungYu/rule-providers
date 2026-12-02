@@ -3,7 +3,6 @@ payload:
   - 'IP-CIDR,224.0.0.0/24,no-resolve'
   - 'DOMAIN-SUFFIX,local'
   - 'DOMAIN-SUFFIX,lan'
-  - 'DOMAIN-SUFFIX,lianqiai.cn'
   - 'DOMAIN-SUFFIX,tencent.com'
   - 'DOMAIN-SUFFIX,qianwen.com'
   - 'DOMAIN-SUFFIX,doubao.com'
@@ -18,6 +17,9 @@ payload:
   - 'DOMAIN-SUFFIX,wps.cn'
   - 'DOMAIN-SUFFIX,taobao.com'
   - 'DOMAIN-SUFFIX,dida365.com'
+  # lianqi
+  - 'DOMAIN-SUFFIX,lianqiai.cn'
+  - 'DOMAIN-SUFFIX,biddingbuddy.cn'
   # bilibili
   - 'DOMAIN-SUFFIX,bilibili.com'
   - 'DOMAIN-SUFFIX,bilivideo.com'
