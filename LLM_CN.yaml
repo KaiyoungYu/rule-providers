@@ -66,3 +66,5 @@ payload:
   - 'DOMAIN-SUFFIX,bdstimg.com'
   - 'DOMAIN-SUFFIX,bcebos.com'
   - 'DOMAIN-SUFFIX,baidupcs.com'
+  # others
+  - 'DOMAIN-SUFFIX,qianlima.com'
