@@ -28,6 +28,7 @@ payload:
   # aliyun
   - 'DOMAIN-SUFFIX,aliyun.com'
   - 'DOMAIN-SUFFIX,cn-hangzhou.log.aliyuncs.com'
+  - 'DOMAIN-SUFFIX,alicdn.com'
   # 飞书核心域名
   - 'DOMAIN-SUFFIX,feishu.cn'
   - 'DOMAIN-SUFFIX,feishucdn.com'
