@@ -48,6 +48,7 @@ payload:
   - 'DOMAIN-SUFFIX,qlogo.cn'
   - 'DOMAIN-SUFFIX,servicewechat.com'
   - 'DOMAIN-SUFFIX,tenpay.com'
+  - 'DOMAIN-SUFFIX,tencentcloud'
   # netease
   - 'DOMAIN-SUFFIX,netease.com'
   - 'DOMAIN-SUFFIX,126.com'
