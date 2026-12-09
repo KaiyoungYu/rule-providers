@@ -64,6 +64,7 @@ payload:
   # qq buddy
   - 'DOMAIN-SUFFIX,tencent.com'
   - 'DOMAIN-SUFFIX,qq.com'
+  - 'DOMAIN-SUFFIX,qq.com.cn'
   - 'DOMAIN-SUFFIX,workbuddy.com'
   - 'DOMAIN-SUFFIX,codebuddy.com'
   - 'DOMAIN-SUFFIX,myqcloud.com'
